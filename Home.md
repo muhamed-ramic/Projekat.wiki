@@ -1,1 +1,1 @@
-Welcome to the Projekat wiki!
+Check task assignment for details about project.
